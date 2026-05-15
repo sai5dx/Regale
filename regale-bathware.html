@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore Luxury Italian Bathroom Designs with exquisite craftsmanship and premium fixtures. Enjoy 20% off this month!" />
+  <meta name="author" content="REGALE" />
+  <meta property="og:title" content="REGALE" />
+  <meta property="og:description" content="Transform your space with exquisite craftsmanship and style." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://regale-bathware.com/" />
+  <title>REGALE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --red: #d9170d;
+      --dark: #0f0f0f;
+      --charcoal: #1c1c1c;
+      --mid: #2e2e2e;
+      --light-gray: #f5f4f0;
+      --warm-white: #faf9f6;
+      --gold: #c9a96e;
+      --text-muted: #888;
+      --border: rgba(201,169,110,0.25);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--warm-white);
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    /* ── PROMO BAR ── */
+    .promo-bar {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(15,15,15,0.97);
+      backdrop-filter: blur(12px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 70px;
+      border-bottom: 1px solid rgba(201,169,110,0.15);
+    }
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 6px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 400;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--red);
+      color: #fff;
+      padding: 9px 22px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: #b81209; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: var(--dark);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: 
+        linear-gradient(135deg, rgba(15,15,15,0.85) 0%, rgba(30,20,15,0.7) 50%, rgba(15,15,15,0.9) 100%),
+        url('https://img1.wsimg.com/isteam/ip/5da61922-9f22-4574-b2b8-51e494afc528/thumbnails/thumbnail-904157fa-f207-44be-b84d-75b49592d671.png') center/cover no-repeat;
+    }
+    .hero-overlay-lines {
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(201,169,110,0.025) 2px,
+        rgba(201,169,110,0.025) 3px
+      );
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      text-align: center;
+      padding: 0 20px;
+      animation: fadeUp 1.2s ease both;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 24px;
+      font-weight: 300;
+    }
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 8vw, 100px);
+      font-weight: 300;
+      color: #fff;
+      line-height: 1.0;
+      margin-bottom: 28px;
+      letter-spacing: 2px;
+    }
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 48px;
+      font-weight: 300;
+      letter-spacing: 1px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--red);
+      color: #fff;
+      padding: 16px 40px;
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: #b81209; transform: translateY(-2px); }
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 16px 40px;
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { background: var(--gold); color: #000; }
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.4);
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+    .scroll-line {
+      width: 1px;
+      height: 48px;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+    @keyframes scrollPulse { 0%,100%{opacity:0.4} 50%{opacity:1} }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(40px)} to{opacity:1;transform:translateY(0)} }
+
+    /* ── SECTION WRAPPER ── */
+    section { padding: 100px 40px; }
+    .section-tag {
+      font-size: 10px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(36px, 5vw, 58px);
+      font-weight: 400;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+    .section-divider {
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin: 20px 0 30px;
+    }
+    .center { text-align: center; }
+    .center .section-divider { margin-left: auto; margin-right: auto; }
+
+    /* ── MISSION ── */
+    .mission {
+      background: var(--charcoal);
+      color: #fff;
+    }
+    .mission-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .mission-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      filter: brightness(0.9) contrast(1.05);
+    }
+    .mission-text .section-title { color: #fff; }
+    .mission-text p {
+      font-size: 15px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.65);
+      font-weight: 300;
+    }
+    .live-style-tag {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 8px;
+      font-weight: 300;
+    }
+
+    /* ── CATALOGUE ── */
+    .catalogue { background: var(--light-gray); }
+    .cat-grid {
+      max-width: 1200px;
+      margin: 50px auto 0;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+    }
+    .cat-item {
+      position: relative;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      cursor: pointer;
+      background: #ccc;
+    }
+    .cat-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .cat-item:hover img { transform: scale(1.07); }
+    .cat-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, transparent 50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+    }
+    .cat-item:hover .cat-overlay { opacity: 1; }
+    .cat-overlay span {
+      color: #fff;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    /* Placeholder colours for catalogue items */
+    .cat-c1 { background: linear-gradient(135deg, #b8c4c8, #8a9ba1); }
+    .cat-c2 { background: linear-gradient(135deg, #d4c5b0, #b8a890); }
+    .cat-c3 { background: linear-gradient(135deg, #c8c0bc, #a09490); }
+    .cat-c4 { background: linear-gradient(135deg, #b4bec2, #8c9ea4); }
+    .cat-c5 { background: linear-gradient(135deg, #cac0b4, #a89880); }
+    .cat-c6 { background: linear-gradient(135deg, #bec4c0, #98a49c); }
+    .cat-c7 { background: linear-gradient(135deg, #c4b8b4, #a09090); }
+    .cat-c8 { background: linear-gradient(135deg, #b4c0bc, #8c9c98); }
+    .cat-label {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      color: rgba(255,255,255,0.7);
+      font-weight: 300;
+    }
+
+    /* ── WARRANTY ── */
+    .warranty { background: var(--dark); color: #fff; }
+    .warranty-inner { max-width: 700px; margin: 0 auto; }
+    .warranty-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      border: 1px solid var(--gold);
+      padding: 22px 36px;
+      margin-bottom: 50px;
+    }
+    .warranty-badge-icon {
+      font-size: 36px;
+      color: var(--gold);
+    }
+    .warranty-badge-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: 2px;
+    }
+    .warranty-badge-sub {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 300;
+    }
+    .warranty-form { display: flex; flex-direction: column; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 500;
+    }
+    .form-group input, .form-group select {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,169,110,0.2);
+      color: #fff;
+      padding: 14px 18px;
+      font-family: 'Jost', sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+    .form-group input:focus { border-color: var(--gold); }
+    .form-group input::placeholder { color: #555; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .attach-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px dashed rgba(201,169,110,0.3);
+      padding: 18px;
+      cursor: pointer;
+      color: #666;
+      font-size: 13px;
+      transition: border-color 0.2s;
+    }
+    .attach-label:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-submit {
+      background: var(--red);
+      color: #fff;
+      border: none;
+      padding: 16px 44px;
+      font-family: 'Jost', sans-serif;
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+      align-self: flex-start;
+    }
+    .btn-submit:hover { background: #b81209; }
+    .recaptcha-note {
+      font-size: 11px;
+      color: #555;
+      margin-top: 6px;
+    }
+    .recaptcha-note a { color: #777; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { background: var(--warm-white); }
+    .testimonials-inner { max-width: 1100px; margin: 0 auto; }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 50px;
+    }
+    .testimonial-card {
+      padding: 36px 32px;
+      border: 1px solid rgba(0,0,0,0.08);
+      position: relative;
+      background: #fff;
+      transition: box-shadow 0.3s;
+    }
+    .testimonial-card:hover { box-shadow: 0 8px 40px rgba(0,0,0,0.08); }
+    .testimonial-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 60px;
+      color: var(--gold);
+      line-height: 0.7;
+      margin-bottom: 18px;
+      font-weight: 300;
+    }
+    .testimonial-text {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #555;
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+    .testimonial-stars { color: var(--gold); font-size: 14px; margin-bottom: 12px; }
+    .testimonial-name { font-size: 13px; font-weight: 500; letter-spacing: 1px; }
+    .testimonial-location { font-size: 11px; color: #999; letter-spacing: 1px; text-transform: uppercase; }
+
+    /* ── CONTACT ── */
+    .contact { background: var(--charcoal); color: #fff; }
+    .contact-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 80px;
+    }
+    .contact-form { display: flex; flex-direction: column; gap: 16px; }
+    .contact-form input, .contact-form textarea {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,169,110,0.2);
+      color: #fff;
+      padding: 14px 18px;
+      font-family: 'Jost', sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+    .contact-form textarea { height: 130px; resize: none; }
+    .contact-form input:focus, .contact-form textarea:focus { border-color: var(--gold); }
+    .contact-form input::placeholder, .contact-form textarea::placeholder { color: #555; }
+    .contact-info h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      margin-bottom: 20px;
+      color: var(--gold);
+    }
+    .contact-info p {
+      font-size: 14px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 30px;
+    }
+    .info-block { margin-bottom: 28px; }
+    .info-block strong {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    .info-block p { font-size: 14px; color: rgba(255,255,255,0.65); margin: 0; }
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table td {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      padding: 5px 0;
+    }
+    .hours-table td:first-child { width: 40px; font-weight: 500; color: rgba(255,255,255,0.8); }
+
+    /* ── TEAM ── */
+    .team { background: var(--light-gray); }
+    .team-inner { max-width: 1100px; margin: 0 auto; }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      margin-top: 50px;
+    }
+    .team-card {
+      background: #fff;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .team-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); }
+    .team-avatar {
+      width: 100%;
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, var(--charcoal), var(--mid));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      font-weight: 300;
+      color: var(--gold);
+    }
+    .team-info { padding: 24px; }
+    .team-role {
+      font-size: 9px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--red);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .team-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .team-desc {
+      font-size: 12.5px;
+      line-height: 1.8;
+      color: #666;
+      font-weight: 300;
+    }
+    .team-highlight {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 12px;
+      font-weight: 500;
+    }
+
+    /* ── SUBSCRIBE ── */
+    .subscribe {
+      background: var(--dark);
+      color: #fff;
+      text-align: center;
+      padding: 80px 40px;
+    }
+    .subscribe h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      font-weight: 300;
+      margin-bottom: 14px;
+    }
+    .subscribe p {
+      color: rgba(255,255,255,0.5);
+      font-size: 14px;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+    .subscribe-form {
+      display: flex;
+      gap: 0;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .subscribe-form input {
+      flex: 1;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(201,169,110,0.25);
+      border-right: none;
+      color: #fff;
+      padding: 14px 20px;
+      font-family: 'Jost', sans-serif;
+      font-size: 14px;
+      outline: none;
+    }
+    .subscribe-form input::placeholder { color: #555; }
+    .subscribe-form button {
+      background: var(--gold);
+      color: #000;
+      border: none;
+      padding: 14px 28px;
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .subscribe-form button:hover { background: #b8944d; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #080808;
+      color: rgba(255,255,255,0.45);
+      padding: 36px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 5px;
+      text-transform: uppercase;
+    }
+    .footer-copy { font-size: 12px; text-align: center; }
+    .footer-social { display: flex; gap: 16px; }
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(201,169,110,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.45);
+      text-decoration: none;
+      font-size: 14px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .footer-social a:hover { border-color: var(--gold); color: var(--gold); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { color: rgba(255,255,255,0.4); text-decoration: none; font-size: 11px; letter-spacing: 1px; }
+    .footer-links a:hover { color: var(--gold); }
+
+    /* ── COOKIE BANNER ── */
+    .cookie-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15,15,15,0.97);
+      border-top: 1px solid rgba(201,169,110,0.2);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      z-index: 9999;
+      flex-wrap: wrap;
+      animation: slideUp 0.4s ease both;
+    }
+    @keyframes slideUp { from{transform:translateY(100%)} to{transform:translateY(0)} }
+    .cookie-banner p { font-size: 13px; color: rgba(255,255,255,0.6); max-width: 700px; }
+    .cookie-btns { display: flex; gap: 12px; }
+    .btn-cookie-accept {
+      background: var(--gold);
+      color: #000;
+      border: none;
+      padding: 10px 22px;
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-cookie-decline {
+      background: transparent;
+      color: rgba(255,255,255,0.5);
+      border: 1px solid rgba(255,255,255,0.15);
+      padding: 10px 22px;
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      font-weight: 400;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .mission-inner { grid-template-columns: 1fr; gap: 40px; }
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonial-grid { grid-template-columns: 1fr 1fr; }
+      .contact-inner { grid-template-columns: 1fr; gap: 50px; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      section { padding: 70px 20px; }
+    }
+    @media (max-width: 580px) {
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: 1fr 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      footer { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- PROMO BAR -->
+<div class="promo-bar">Get 20% off this month when you try our services!</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <a class="nav-logo" href="#">REGALE</a>
+  <ul class="nav-links">
+    <li><a href="#mission">About</a></li>
+    <li><a href="#catalogue">Catalogue</a></li>
+    <li><a href="#warranty">Warranty</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#team">Team</a></li>
+  </ul>
+  <a class="nav-cta" href="tel:7018302215">Free Quote</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay-lines"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Italian Craftsmanship &nbsp;·&nbsp; Premium Fixtures</p>
+    <h1 class="hero-title">Luxury Italian<br><em>Bathroom</em> Designs</h1>
+    <p class="hero-sub">Transform your space with exquisite craftsmanship and style.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" href="tel:7018302215">Get Your Free Quote</a>
+      <a class="btn-outline" href="mailto:regale170892@gmail.com">Email Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</div>
+
+<!-- MISSION -->
+<section class="mission" id="mission">
+  <div class="mission-inner">
+    <div>
+      <img
+        class="mission-img"
+        src="https://img1.wsimg.com/isteam/getty/1198321102/:/rs=w:600,h:300,cg:true,m/cr=w:600,h:300"
+        alt="Cozy bathroom corner with white towels, soap, and fresh calla lilies."
+        onerror="this.style.background='linear-gradient(135deg,#2a2a2a,#1a1a1a)';this.style.minHeight='300px';"
+      />
+    </div>
+    <div class="mission-text">
+      <p class="live-style-tag">live your style</p>
+      <p class="section-tag">Our Mission</p>
+      <h2 class="section-title" style="color:#fff;">Our Mission</h2>
+      <div class="section-divider"></div>
+      <p>At REGALE, we are committed to delivering exceptional construction services that embody quality and elegance. Our mission is to create spaces that reflect luxury and sophistication, ensuring that every project is a masterpiece.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOGUE -->
+<section class="catalogue" id="catalogue">
+  <div class="center">
+    <p class="section-tag">Portfolio</p>
+    <h2 class="section-title">Showcasing Our Stunning Catalogue</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="cat-grid">
+    <div class="cat-item cat-c1">
+      <div class="cat-label">Basin Collection</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c2">
+      <div class="cat-label">Freestanding Tubs</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c3">
+      <div class="cat-label">Shower Systems</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c4">
+      <div class="cat-label">Vanity Units</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c5">
+      <div class="cat-label">Wall Panels</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c6">
+      <div class="cat-label">Sanitaryware</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c7">
+      <div class="cat-label">Accessories</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+    <div class="cat-item cat-c8">
+      <div class="cat-label">Brassware</div>
+      <div class="cat-overlay"><span>View Collection</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WARRANTY -->
+<section class="warranty" id="warranty">
+  <div class="warranty-inner">
+    <div class="center" style="margin-bottom:50px;">
+      <p class="section-tag">Customer Care</p>
+      <h2 class="section-title" style="color:#fff;">Reach for Warranty</h2>
+      <div class="section-divider"></div>
+      <div class="warranty-badge" style="margin:0 auto;display:inline-flex;">
+        <div class="warranty-badge-icon">🛡</div>
+        <div>
+          <div class="warranty-badge-text">2 Year Warranty</div>
+          <div class="warranty-badge-sub">Product Registration</div>
+        </div>
+      </div>
+    </div>
+    <form class="warranty-form" onsubmit="return false;">
+      <h4 style="font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);font-weight:400;letter-spacing:1px;">Product Registration Details</h4>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Invoice No. *</label>
+          <input type="text" placeholder="Enter invoice number" required />
+        </div>
+        <div class="form-group">
+          <label>Product Name / Size</label>
+          <input type="text" placeholder="e.g. Basin 600mm" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email / Phone No. *</label>
+        <input type="text" placeholder="Your email or phone" required />
+      </div>
+      <div class="form-group">
+        <label>Attach Image</label>
+        <label class="attach-label">
+          <span>📎</span> Click to attach product image
+          <input type="file" style="display:none;" accept="image/*" />
+        </label>
+      </div>
+      <button class="btn-submit" type="submit">Submit Registration</button>
+      <p class="recaptcha-note">This site is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply.</p>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="testimonials-inner">
+    <div class="center">
+      <p class="section-tag">Reviews</p>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">REGALE transformed our master bathroom completely. The Italian fixtures are breathtaking and the quality is unparalleled. Every detail was handled with care and professionalism.</p>
+        <div class="testimonial-name">Priya Mehta</div>
+        <div class="testimonial-location">Mumbai, India</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Exceptional craftsmanship and a team that truly listens. Our bathroom now feels like a five-star hotel suite. The 2-year warranty gives us complete peace of mind.</p>
+        <div class="testimonial-name">Arjun Sharma</div>
+        <div class="testimonial-location">Delhi, India</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">From first consultation to final installation, the REGALE team was outstanding. The products are truly luxury-grade and the service was world-class throughout.</p>
+        <div class="testimonial-name">Sunita Rana</div>
+        <div class="testimonial-location">Himachal Pradesh, India</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div>
+      <p class="section-tag">Get In Touch</p>
+      <h2 class="section-title" style="color:#fff;">Contact Us</h2>
+      <div class="section-divider"></div>
+      <h4 style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold);font-weight:400;margin-bottom:24px;">Get a Free Quote!</h4>
+      <form class="contact-form" onsubmit="return false;">
+        <div class="form-row">
+          <input type="text" placeholder="Name" />
+          <input type="email" placeholder="Email *" required />
+        </div>
+        <input type="tel" placeholder="Phone" />
+        <input type="text" placeholder="Address (Street, City, Zip Code)" />
+        <label class="attach-label" style="border-color:rgba(201,169,110,0.2);color:#555;">
+          <span>📎</span> Attach Files
+          <input type="file" style="display:none;" multiple />
+        </label>
+        <button class="btn-submit" type="submit">Send Message</button>
+        <p class="recaptcha-note">This site is protected by reCAPTCHA and the Google <a href="https://policies.google.com/privacy" style="color:#777;">Privacy Policy</a> and <a href="https://policies.google.com/terms" style="color:#777;">Terms of Service</a> apply.</p>
+      </form>
+    </div>
+    <div class="contact-info">
+      <h4>Better yet, see us in person!</h4>
+      <p>We stay in constant communication with our customers until the job is done. To get a free quote, or if you have questions or special requests, just drop us a line.</p>
+      <div class="info-block">
+        <strong>Address</strong>
+        <p>510, opposite degree college group, near Vishwakarma, Anu, Chouk, Hamirpur, Himachal Pradesh 177005, India</p>
+      </div>
+      <div class="info-block">
+        <strong>Email</strong>
+        <p><a href="mailto:regale170892@gmail.com" style="color:rgba(255,255,255,0.65);text-decoration:none;">regale170892@gmail.com</a></p>
+      </div>
+      <div class="info-block">
+        <strong>Business Hours</strong>
+        <table class="hours-table">
+          <tr><td>Mon</td><td>09:00 am – 05:00 pm</td></tr>
+          <tr><td>Tue</td><td>09:00 am – 05:00 pm</td></tr>
+          <tr><td>Wed</td><td>09:00 am – 05:00 pm</td></tr>
+          <tr><td>Thu</td><td>09:00 am – 05:00 pm</td></tr>
+          <tr><td>Fri</td><td>09:00 am – 05:00 pm</td></tr>
+          <tr><td>Sat</td><td>09:00 am – 05:00 pm</td></tr>
+          <tr><td>Sun</td><td style="color:#d9170d;">Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP TEAM -->
+<section class="team" id="team">
+  <div class="team-inner">
+    <div class="center">
+      <p class="section-tag">Leadership</p>
+      <h2 class="section-title">Leadership Team</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">SR</div>
+        <div class="team-info">
+          <div class="team-role">Managing Director</div>
+          <div class="team-name">Sai Shaswat Rana</div>
+          <p class="team-desc">Founded the business in 2026. Deep industry knowledge and experience, hands-on involvement in initiation and execution of strategy. Drives High Governance Standards.</p>
+          <div class="team-highlight">Est. 2026</div>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">RS</div>
+        <div class="team-info">
+          <div class="team-role">Chief Executive Officer</div>
+          <div class="team-name">Rinki Sharma</div>
+          <p class="team-desc">Actively associated with Design Innovations, Product, R&D, Channel Outreach and sales. Equal focus on Marketing Strategy, Communications and overall profitability.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">KS</div>
+        <div class="team-info">
+          <div class="team-role">Chief Marketing Officer</div>
+          <div class="team-name">Kshitij Sharma</div>
+          <p class="team-desc">Handling product designing and sales strategy.</p>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">RK</div>
+        <div class="team-info">
+          <div class="team-role">National Sales Manager</div>
+          <div class="team-name">Ravi Kumar</div>
+          <p class="team-desc">Handling sale and marketing management all over India. Strategy for North India.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<div class="subscribe">
+  <h3>Subscribe</h3>
+  <p>Sign up for updates, deals, and maintenance tips.</p>
+  <div class="subscribe-form">
+    <input type="email" placeholder="Email Address" />
+    <button>Sign up</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">REGALE</div>
+  <p class="footer-copy">Copyright © 2026 REGALE – All Rights Reserved.</p>
+  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:14px;">
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/profile.php?id=61581638760944" target="_blank" title="Facebook">f</a>
+      <a href="https://www.instagram.com/regalebathware/" target="_blank" title="Instagram">in</a>
+      <a href="https://www.linkedin.com/company/110889644/" target="_blank" title="LinkedIn">li</a>
+    </div>
+  </div>
+</footer>
+
+<!-- COOKIE BANNER -->
+<div class="cookie-banner" id="cookieBanner">
+  <p><strong style="color:#fff;">This website uses cookies.</strong><br>We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data.</p>
+  <div class="cookie-btns">
+    <button class="btn-cookie-decline" onclick="document.getElementById('cookieBanner').style.display='none'">Decline</button>
+    <button class="btn-cookie-accept" onclick="document.getElementById('cookieBanner').style.display='none'">Accept</button>
+  </div>
+</div>
+
+</body>
+</html>
